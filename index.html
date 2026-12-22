@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- SEO: if you move to your own domain, replace tamilmani-17.github.io here, in robots.txt and sitemap.xml -->
+  <title>Tamil Mani E (Tamilmani) – Senior Software Engineer | Node.js, NestJS, AI</title>
+  <meta name="description" content="Tamil Mani E (Tamilmani) is a Senior Software Engineer in Coimbatore building B2B marketplace platforms: AI-powered buying and onboarding flows, multi-country KYC/KYB, RBAC, analytics and production releases with Node.js, NestJS, MongoDB and AWS.">
+  <meta name="author" content="Tamil Mani E">
+  <meta name="robots" content="index, follow">
+  <meta name="google-site-verification" content="rpntpwlzVqQe5c1wKmfGUkK7LJHtnhbvfb8igRWlVKg" />
+  <meta name="theme-color" content="#0A0B0F">
+  <link rel="canonical" href="https://tamilmani-17.github.io/">
+
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Tamil Mani E – Senior Software Engineer">
+  <meta property="og:description" content="AI-powered B2B flows, multi-country KYC/KYB, RBAC, analytics and production releases with Node.js, NestJS, MongoDB and AWS.">
+  <meta property="og:url" content="https://tamilmani-17.github.io/">
+  <meta name="twitter:card" content="summary">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Tamil Mani E",
+    "alternateName": ["Tamilmani E", "Tamil Mani", "Naresh Tamilmani"],
+    "url": "https://tamilmani-17.github.io/",
+    "jobTitle": "Senior Software Engineer",
+    "worksFor": { "@type": "Organization", "name": "Pepagora" },
+    "address": { "@type": "PostalAddress", "addressLocality": "Coimbatore", "addressRegion": "Tamil Nadu", "addressCountry": "IN" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Paavai Engineering College" },
+    "knowsAbout": ["Node.js", "NestJS", "TypeScript", "MongoDB", "MySQL", "React", "Next.js", "AWS", "Docker", "Microservices", "REST APIs", "RBAC", "KYC/KYB verification", "Large Language Models", "Release management"],
+    "sameAs": ["https://www.linkedin.com/in/nareshtamilmani/"]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #0A0B0F;
+      --bg-2: #0E1016;
+      --surface: #12141B;
+      --surface-2: #171A23;
+      --line: #222632;
+      --line-2: #2C3140;
+      --text: #E8EAF0;
+      --muted: #8E95A6;
+      --dim: #5F6677;
+      --blue: #6EA8FE;
+      --violet: #A78BFA;
+      --green: #4ADE80;
+      --grad: linear-gradient(120deg, #6EA8FE 0%, #A78BFA 100%);
+      --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      --radius: 16px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      font-size: 16.5px;
+      -webkit-font-smoothing: antialiased;
+    }
+    ::selection { background: rgba(110,168,254,0.3); }
+    a { color: inherit; text-decoration: none; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 28px; }
+    .grad-text { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+
+    /* ---------- Nav ---------- */
+    nav {
+      position: fixed; inset: 0 0 auto 0; z-index: 30;
+      transition: background .25s ease, border-color .25s ease;
+      border-bottom: 1px solid transparent;
+    }
+    nav.scrolled { background: rgba(10,11,15,0.78); backdrop-filter: blur(14px); border-bottom-color: var(--line); }
+    nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+    .logo { font-family: var(--mono); font-weight: 500; font-size: 15px; display: inline-flex; align-items: center; gap: 10px; }
+    .logo i {
+      font-style: normal; width: 32px; height: 32px; border-radius: 9px;
+      display: grid; place-items: center; font-weight: 700; font-size: 13px;
+      background: var(--surface-2); border: 1px solid var(--line-2);
+    }
+    nav ul { list-style: none; display: flex; gap: 30px; margin: 0; padding: 0; font-size: 14px; }
+    nav ul a { color: var(--muted); font-family: var(--mono); transition: color .2s; }
+    nav ul a span { color: var(--blue); margin-right: 4px; }
+    nav ul a:hover { color: var(--text); }
+
+    /* ---------- Hero ---------- */
+    .hero { position: relative; min-height: 100vh; display: flex; align-items: center; overflow: hidden; }
+    #scene { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+    .hero::before {   /* soft glow, also the fallback if WebGL is unavailable */
+      content: ""; position: absolute; inset: 0;
+      background:
+        radial-gradient(800px 500px at 75% 30%, rgba(167,139,250,0.14), transparent 60%),
+        radial-gradient(700px 500px at 20% 80%, rgba(110,168,254,0.12), transparent 60%);
+    }
+    .hero::after {    /* fade into page */
+      content: ""; position: absolute; inset: auto 0 0 0; height: 220px;
+      background: linear-gradient(to bottom, transparent, var(--bg)); pointer-events: none;
+    }
+    .hero .wrap { position: relative; z-index: 2; width: 100%; padding-top: 90px; padding-bottom: 80px; }
+    .status {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-family: var(--mono); font-size: 13px; color: var(--muted);
+      padding: 7px 14px; border: 1px solid var(--line-2); border-radius: 999px;
+      background: rgba(18,20,27,0.6); backdrop-filter: blur(6px);
+      white-space: nowrap; max-width: 100%;
+    }
+    .status b { width: 8px; height: 8px; border-radius: 50%; background: var(--green); box-shadow: 0 0 0 4px rgba(74,222,128,0.15); }
+    .hello { font-family: var(--mono); color: var(--blue); font-size: 15px; margin: 34px 0 8px; }
+    h1 { font-size: clamp(46px, 8vw, 92px); line-height: 1; margin: 0; font-weight: 800; letter-spacing: -0.045em; }
+    .h1-sub { font-size: clamp(28px, 4.6vw, 54px); line-height: 1.08; margin: 10px 0 0; font-weight: 700; letter-spacing: -0.035em; color: var(--muted); }
+    .hero p.tag { max-width: 590px; color: var(--muted); font-size: 18px; margin: 26px 0 36px; }
+    .hero p.tag strong { color: var(--text); font-weight: 500; }
+    .buttons { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 9px; padding: 13px 22px; border-radius: 12px;
+      font-weight: 600; font-size: 15px; transition: transform .2s ease, box-shadow .2s ease, border-color .2s, background .2s;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn.primary { background: var(--text); color: var(--bg); }
+    .btn.primary:hover { box-shadow: 0 10px 30px -10px rgba(110,168,254,0.55); }
+    .btn.ghost { border: 1px solid var(--line-2); color: var(--text); background: rgba(18,20,27,0.55); backdrop-filter: blur(6px); }
+    .btn.ghost:hover { border-color: var(--blue); }
+    .btn svg { width: 16px; height: 16px; }
+
+    .scroll-hint {
+      position: absolute; left: 50%; bottom: 28px; transform: translateX(-50%); z-index: 3;
+      font-family: var(--mono); font-size: 12px; color: var(--dim); letter-spacing: .1em;
+      display: flex; flex-direction: column; align-items: center; gap: 10px;
+    }
+    .scroll-hint::after { content: ""; width: 1px; height: 36px; background: linear-gradient(var(--dim), transparent); animation: drip 2s infinite; }
+    @keyframes drip { 0% { transform: scaleY(0); transform-origin: top; } 50% { transform: scaleY(1); transform-origin: top; } 51% { transform-origin: bottom; } 100% { transform: scaleY(0); transform-origin: bottom; } }
+
+    /* ---------- Stats strip ---------- */
+    .stats { display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg-2); margin-top: -40px; position: relative; z-index: 4; }
+    .stat { padding: 26px; border-right: 1px solid var(--line); }
+    .stat:last-child { border-right: 0; }
+    .stat b { display: block; font-size: 34px; font-weight: 700; letter-spacing: -0.03em; line-height: 1.1; }
+    .stat span { font-size: 14px; color: var(--muted); }
+
+    /* ---------- Sections ---------- */
+    section { padding: 120px 0 0; }
+    .sec-head { display: flex; align-items: center; gap: 18px; margin-bottom: 14px; }
+    .sec-head .num { font-family: var(--mono); color: var(--blue); font-size: 15px; }
+    .sec-head h2 { margin: 0; font-size: clamp(28px, 3.6vw, 38px); letter-spacing: -0.03em; font-weight: 700; white-space: nowrap; }
+    .sec-head .rule { flex: 1; height: 1px; background: var(--line); max-width: 320px; }
+    .sec-lead { color: var(--muted); max-width: 640px; margin: 0 0 44px; }
+
+    /* Featured projects */
+    .featured { display: grid; grid-template-columns: repeat(6, 1fr); gap: 18px; }
+    .card {
+      position: relative; grid-column: span 2;
+      background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 28px; display: flex; flex-direction: column; overflow: hidden;
+      transition: border-color .25s, transform .25s;
+    }
+    .card.wide { grid-column: span 3; }
+    .card::before {   /* cursor spotlight */
+      content: ""; position: absolute; inset: 0; opacity: 0; transition: opacity .3s;
+      background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), rgba(110,168,254,0.10), transparent 45%);
+      pointer-events: none;
+    }
+    .card:hover { border-color: var(--line-2); transform: translateY(-3px); }
+    .card:hover::before { opacity: 1; }
+    .card-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+    .chip { font-family: var(--mono); font-size: 12px; color: var(--blue); padding: 5px 10px; border-radius: 8px; background: rgba(110,168,254,0.08); border: 1px solid rgba(110,168,254,0.18); }
+    .chip.v { color: var(--violet); background: rgba(167,139,250,0.08); border-color: rgba(167,139,250,0.2); }
+    .chip.g { color: var(--green); background: rgba(74,222,128,0.07); border-color: rgba(74,222,128,0.2); }
+    .card-top .date { font-family: var(--mono); font-size: 12px; color: var(--dim); }
+    .card h3 { font-size: 21px; letter-spacing: -0.02em; margin: 0 0 10px; line-height: 1.3; }
+    .card p { color: var(--muted); margin: 0 0 18px; font-size: 15.5px; }
+    .card ul { list-style: none; margin: 0 0 22px; padding: 0; font-size: 14.5px; color: #c3c8d4; }
+    .card li { position: relative; padding-left: 20px; margin-bottom: 9px; }
+    .card li::before { content: "▹"; position: absolute; left: 0; color: var(--blue); font-family: var(--mono); }
+    .stack { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: auto; font-family: var(--mono); font-size: 12.5px; color: var(--dim); }
+
+    .flags { display: flex; gap: 10px; margin: 0 0 18px; flex-wrap: wrap; }
+    .flag { border: 1px solid var(--line-2); border-radius: 10px; padding: 8px 12px; background: var(--surface-2); min-width: 94px; }
+    .flag b { display: block; font-size: 14px; }
+    .flag span { font-family: var(--mono); font-size: 11.5px; color: var(--muted); }
+
+    /* Other work */
+    .other { margin-top: 70px; }
+    .other h3 { font-size: 20px; margin: 0 0 22px; letter-spacing: -0.02em; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .mini { background: var(--bg-2); border: 1px solid var(--line); border-radius: 14px; padding: 24px; transition: border-color .2s, transform .2s; }
+    .mini:hover { border-color: var(--line-2); transform: translateY(-2px); }
+    .mini .ico { width: 38px; height: 38px; border-radius: 10px; display: grid; place-items: center; margin-bottom: 16px; background: var(--surface-2); border: 1px solid var(--line-2); color: var(--blue); }
+    .mini .ico svg { width: 18px; height: 18px; }
+    .mini h4 { margin: 0 0 6px; font-size: 16.5px; letter-spacing: -0.01em; }
+    .mini p { margin: 0 0 14px; color: var(--muted); font-size: 14.5px; }
+    .mini .stack { font-size: 12px; }
+
+    /* Release pipeline */
+    .pipe { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 40px; position: relative; overflow: hidden; }
+    .pipe::after { content: ""; position: absolute; width: 520px; height: 520px; right: -180px; top: -220px; background: radial-gradient(circle, rgba(167,139,250,0.12), transparent 65%); pointer-events: none; }
+    .flow { display: grid; grid-template-columns: repeat(4, 1fr); margin-bottom: 38px; position: relative; }
+    .node { position: relative; padding-right: 20px; }
+    .node .dot { width: 14px; height: 14px; border-radius: 50%; background: var(--bg); border: 2px solid var(--blue); position: relative; z-index: 2; }
+    .node.prod .dot { border-color: var(--green); background: var(--green); box-shadow: 0 0 0 6px rgba(74,222,128,0.15); }
+    .node:not(:last-child)::before { content: ""; position: absolute; left: 14px; right: 0; top: 6px; height: 2px; background: linear-gradient(90deg, var(--blue), var(--violet)); opacity: .55; }
+    .node b { display: block; margin-top: 16px; font-size: 16px; }
+    .node span { font-family: var(--mono); font-size: 12.5px; color: var(--dim); }
+    .duties { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; position: relative; z-index: 1; }
+    .duty { background: var(--bg-2); border: 1px solid var(--line); border-radius: 12px; padding: 18px; }
+    .duty b { display: block; font-size: 15px; margin-bottom: 4px; }
+    .duty span { font-size: 14px; color: var(--muted); }
+
+    /* Skills */
+    .skills { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .skillbox { border: 1px solid var(--line); border-radius: 14px; padding: 22px; background: var(--bg-2); }
+    .skillbox h3 { margin: 0 0 14px; font-family: var(--mono); font-weight: 500; font-size: 13px; color: var(--blue); }
+    .skillbox ul { list-style: none; margin: 0; padding: 0; font-size: 14.5px; color: #c3c8d4; }
+    .skillbox li { padding: 5px 0; border-bottom: 1px dashed var(--line); }
+    .skillbox li:last-child { border-bottom: 0; }
+
+    /* Experience */
+    .exp { border-left: 1px solid var(--line-2); margin-left: 6px; }
+    .job { position: relative; padding: 0 0 38px 34px; }
+    .job::before { content: ""; position: absolute; left: -6px; top: 7px; width: 11px; height: 11px; border-radius: 50%; background: var(--bg); border: 2px solid var(--blue); }
+    .job:first-child::before { background: var(--blue); box-shadow: 0 0 0 5px rgba(110,168,254,0.18); }
+    .job .when { font-family: var(--mono); font-size: 13px; color: var(--dim); }
+    .job h3 { margin: 4px 0 6px; font-size: 19px; letter-spacing: -0.01em; }
+    .job h3 em { font-style: normal; color: var(--blue); }
+    .job p { margin: 0; color: var(--muted); max-width: 760px; font-size: 15.5px; }
+
+    /* Contact */
+    .contact { text-align: center; padding: 140px 0 120px; }
+    .contact .num { font-family: var(--mono); color: var(--blue); font-size: 15px; }
+    .contact h2 { font-size: clamp(36px, 6vw, 64px); letter-spacing: -0.04em; margin: 14px 0 16px; line-height: 1.05; }
+    .contact p { color: var(--muted); max-width: 520px; margin: 0 auto 34px; }
+    .contact .buttons { justify-content: center; }
+    footer { border-top: 1px solid var(--line); padding: 26px 0; font-family: var(--mono); font-size: 12.5px; color: var(--dim); }
+    footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+
+    /* Reveal on scroll */
+    .reveal { opacity: 0; transform: translateY(24px); transition: opacity .8s cubic-bezier(.2,.7,.2,1), transform .8s cubic-bezier(.2,.7,.2,1); }
+    .reveal.in { opacity: 1; transform: none; }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { opacity: 1; transform: none; transition: none; }
+      .scroll-hint::after { animation: none; }
+      html { scroll-behavior: auto; }
+    }
+
+    /* ---------- Responsive ---------- */
+    @media (max-width: 980px) {
+      nav ul { gap: 18px; font-size: 13px; }
+      nav ul a span { display: none; }
+      .card, .card.wide { grid-column: span 3; }
+      .featured .card:nth-child(3) { grid-column: span 6; }
+      .grid-3 { grid-template-columns: 1fr 1fr; }
+      .skills, .duties { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 500px) {
+      .status .loc { display: none; }
+    }
+    @media (max-width: 420px) {
+      .buttons .btn { flex: 1 1 auto; justify-content: center; }
+    }
+    @media (max-width: 720px) {
+      nav ul { display: none; }
+      .wrap { padding: 0 20px; }
+      .hero { min-height: 92vh; }
+      .hero p.tag { font-size: 16.5px; }
+      .scroll-hint { display: none; }
+      .stats { grid-template-columns: 1fr 1fr; margin-top: -20px; }
+      .stat { padding: 20px; }
+      .stat:nth-child(2) { border-right: 0; }
+      .stat:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+      .stat b { font-size: 28px; }
+      section { padding-top: 90px; }
+      .sec-head .rule { display: none; }
+      .sec-head h2 { white-space: normal; }
+      .featured { grid-template-columns: 1fr; }
+      .card, .card.wide, .featured .card:nth-child(3) { grid-column: auto; }
+      .grid-3, .skills, .duties { grid-template-columns: 1fr; }
+      .pipe { padding: 26px; }
+      .flow { grid-template-columns: 1fr; gap: 22px; }
+      .node { display: grid; grid-template-columns: 14px 1fr; column-gap: 16px; align-items: center; }
+      .node::before { display: none; }
+      .node b { margin-top: 0; }
+      .node span { grid-column: 2; }
+    }
+  </style>
+</head>
+<body>
+  <nav id="nav">
+    <div class="wrap">
+      <a class="logo" href="#top"><i>TM</i>tamilmani.e</a>
+      <ul>
+        <li><a href="#work"><span>01.</span>Work</a></li>
+        <li><a href="#releases"><span>02.</span>Releases</a></li>
+        <li><a href="#skills"><span>03.</span>Skills</a></li>
+        <li><a href="#experience"><span>04.</span>Experience</a></li>
+        <li><a href="#contact"><span>05.</span>Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="top">
+    <!-- ================= HERO ================= -->
+    <header class="hero">
+      <canvas id="scene" aria-hidden="true"></canvas>
+      <div class="wrap">
+        <span class="status"><b></b>Senior Full-Stack Engineer<span class="loc"> · Coimbatore, India</span></span>
+        <p class="hello">Hi, my name is</p>
+        <h1>Tamil Mani E.</h1>
+        <p class="tag">
+          <strong>Senior full-stack engineer</strong> at a B2B marketplace. I turn complex business problems
+          into reliable software: I build end-to-end systems and <strong>AI features</strong>,
+          and ship them to production.
+        </p>
+        <div class="buttons">
+          <a class="btn primary" href="#work">See my work
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn ghost" href="https://www.linkedin.com/in/nareshtamilmani/" rel="me">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3v-11zm7 0h3.8v1.5h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1v5.45h-4v-4.83c0-1.15-.02-2.63-1.6-2.63-1.6 0-1.85 1.25-1.85 2.55v4.91h-4v-11z"/></svg>
+            LinkedIn</a>
+        </div>
+      </div>
+      <div class="scroll-hint">SCROLL</div>
+    </header>
+
+    <div class="wrap">
+      <div class="stats reveal">
+        <div class="stat"><b class="grad-text">4+ yrs</b><span>shipping production software</span></div>
+        <div class="stat"><b class="grad-text">Full stack</b><span>backend, frontend &amp; cloud</span></div>
+        <div class="stat"><b class="grad-text">4</b><span>environments I release to</span></div>
+        <div class="stat"><b class="grad-text">1 yr+</b><span>owning deployments &amp; branches</span></div>
+      </div>
+    </div>
+
+    <!-- ================= WORK ================= -->
+    <section id="work">
+      <div class="wrap">
+        <div class="sec-head reveal"><span class="num">01.</span><h2>Things I've built</h2><span class="rule"></span></div>
+        <p class="sec-lead reveal">Recent features on a live B2B marketplace, built end to end with NestJS, Node.js, MongoDB, React/Next.js and AWS.</p>
+
+        <div class="featured">
+          <article class="card reveal">
+            <div class="card-top"><span class="chip v">AI</span><span class="date">2026</span></div>
+            <h3>AI-powered buy requests</h3>
+            <p>Buyers describe what they need in their own words, and AI turns it into a clear, structured request that suppliers can respond to.</p>
+            <ul>
+              <li>Natural-language and multimodal input</li>
+              <li>AI-assisted understanding of the buyer's need</li>
+              <li>Review and approval workflow</li>
+              <li>Matching requests with relevant suppliers</li>
+            </ul>
+            <div class="stack"><span>NestJS</span><span>LLM APIs</span><span>MongoDB</span><span>Next.js</span></div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-top"><span class="chip v">AI</span><span class="date">2026</span></div>
+            <h3>AI onboarding assistant</h3>
+            <p>Helps new businesses get set up on the marketplace much faster, with AI doing most of the data entry.</p>
+            <ul>
+              <li>Separate flows for selling, sourcing or both</li>
+              <li>AI pre-fills the business profile and products</li>
+              <li>Chat assistant that guides every step</li>
+              <li>Review before the business goes live</li>
+            </ul>
+            <div class="stack"><span>Next.js</span><span>NestJS</span><span>LLM APIs</span><span>MongoDB</span></div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-top"><span class="chip g">In production</span><span class="date">2026</span></div>
+            <h3>Multi-country KYC &amp; KYB verification</h3>
+            <p>Identity and business verification for users and companies, built to support different countries and rules.</p>
+            <ul>
+              <li>Automatic verification plus a manual review path</li>
+              <li>Government ID, face and business registration checks</li>
+              <li>Admin review with a full audit trail</li>
+              <li>Secure document storage</li>
+            </ul>
+            <div class="stack"><span>NestJS</span><span>MongoDB</span><span>AWS S3</span></div>
+          </article>
+
+          <article class="card wide reveal">
+            <div class="card-top"><span class="chip">Analytics</span><span class="date">2026</span></div>
+            <h3>Reports &amp; analytics dashboard</h3>
+            <p>A large analytics module the business team uses every day to see how the marketplace is doing.</p>
+            <ul>
+              <li>Daily KPIs and trends for any date range</li>
+              <li>Lead funnel and conversion tracking</li>
+              <li>Member, supplier and search insights</li>
+              <li>Multiple boards for different teams</li>
+            </ul>
+            <div class="stack"><span>NestJS</span><span>MongoDB aggregations</span><span>React</span></div>
+          </article>
+
+          <article class="card wide reveal">
+            <div class="card-top"><span class="chip">Security</span><span class="date">2026</span></div>
+            <h3>RBAC for the entire admin panel</h3>
+            <p>Role-based access control behind every module of the admin panel, so each team sees only what it needs.</p>
+            <ul>
+              <li>Access groups with modules assigned per group</li>
+              <li>User list, user creation and group membership</li>
+              <li>Audit logs of who changed what</li>
+            </ul>
+            <div class="stack"><span>NestJS</span><span>JWT</span><span>Guards</span><span>MongoDB</span></div>
+          </article>
+        </div>
+
+        <div class="other">
+          <h3 class="reveal">Other things I've built</h3>
+          <div class="grid-3">
+            <div class="mini reveal">
+              <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM14 20h.01M17 20h4v-3"/></svg></div>
+              <h4>QR code lead collection</h4>
+              <p>Personal QR codes for events and exhibitions, a mobile buyer form, automatic lead assignment and scan tracking.</p>
+              <div class="stack"><span>Next.js</span><span>NestJS</span><span>S3</span></div>
+            </div>
+            <div class="mini reveal">
+              <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h10M4 18h6"/><path d="M17 15l3 3-3 3"/></svg></div>
+              <h4>Product groups &amp; subgroups</h4>
+              <p>Sellers organise products into groups and subgroups, with drag-and-drop ordering for their catalog.</p>
+              <div class="stack"><span>React</span><span>NestJS</span><span>MongoDB</span></div>
+            </div>
+            <div class="mini reveal">
+              <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
+              <h4>Hosting &amp; SSL automation</h4>
+              <p>An internal tool that hosts sites on remote servers, issues SSL certificates and migrates data automatically.</p>
+              <div class="stack"><span>Node.js</span><span>Ansible</span><span>Linux</span></div>
+            </div>
+            <div class="mini reveal">
+              <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg></div>
+              <h4>MySQL → MongoDB migration</h4>
+              <p>Moved core marketplace data to MongoDB as part of the move to microservices.</p>
+              <div class="stack"><span>MySQL</span><span>MongoDB</span><span>Node.js</span></div>
+            </div>
+            <div class="mini reveal">
+              <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div>
+              <h4>Seller dashboard analytics</h4>
+              <p>Lead and engagement insights so sellers can see what's working on their storefront.</p>
+              <div class="stack"><span>NestJS</span><span>MongoDB</span></div>
+            </div>
+            <div class="mini reveal">
+              <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+              <h4>Lead management</h4>
+              <p>Capturing, routing and tracking buyer leads across the marketplace.</p>
+              <div class="stack"><span>NestJS</span><span>MongoDB</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= RELEASES ================= -->
+    <section id="releases">
+      <div class="wrap">
+        <div class="sec-head reveal"><span class="num">02.</span><h2>I ship it to production</h2><span class="rule"></span></div>
+        <p class="sec-lead reveal">For the past year I've owned deployments for the platform: reviewing and merging pull requests, resolving conflicts, managing branches and releasing across every environment.</p>
+
+        <div class="pipe reveal">
+          <div class="flow">
+            <div class="node"><div class="dot"></div><b>Local</b><span>integration</span></div>
+            <div class="node"><div class="dot"></div><b>Dev</b><span>development</span></div>
+            <div class="node"><div class="dot"></div><b>UAT</b><span>acceptance</span></div>
+            <div class="node prod"><div class="dot"></div><b>Production</b><span>live</span></div>
+          </div>
+          <div class="duties">
+            <div class="duty"><b>Pull requests</b><span>Review and merge PRs from the whole team</span></div>
+            <div class="duty"><b>Conflicts</b><span>Resolve merge conflicts before they block a release</span></div>
+            <div class="duty"><b>Branches</b><span>Own the branching model and keep it clean</span></div>
+            <div class="duty"><b>Deployments</b><span>Release through Dev, UAT and Production</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section id="skills">
+      <div class="wrap">
+        <div class="sec-head reveal"><span class="num">03.</span><h2>Skills</h2><span class="rule"></span></div>
+        <p class="sec-lead reveal">What I use day to day.</p>
+        <div class="skills">
+          <div class="skillbox reveal"><h3>// backend</h3><ul><li>Node.js</li><li>NestJS</li><li>TypeScript</li><li>REST APIs &amp; microservices</li><li>JWT &amp; RBAC</li><li>PHP, Python</li></ul></div>
+          <div class="skillbox reveal"><h3>// data &amp; frontend</h3><ul><li>MongoDB</li><li>MySQL</li><li>React</li><li>Next.js</li><li>JavaScript</li></ul></div>
+          <div class="skillbox reveal"><h3>// cloud &amp; devops</h3><ul><li>AWS: S3, EC2, SQS</li><li>Docker</li><li>Ansible</li><li>Git &amp; branching</li><li>Release management</li></ul></div>
+          <div class="skillbox reveal"><h3>// ai &amp; integrations</h3><ul><li>LLM APIs</li><li>AI feature integration</li><li>Identity verification APIs</li><li>Face verification</li><li>Third-party API integration</li></ul></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section id="experience">
+      <div class="wrap">
+        <div class="sec-head reveal"><span class="num">04.</span><h2>Experience</h2><span class="rule"></span></div>
+        <p class="sec-lead reveal">From PHP developer to senior engineer in four years.</p>
+        <div class="exp">
+          <div class="job reveal">
+            <div class="when">May 2026 – Present</div>
+            <h3>Senior Software Engineer <em>@ Pepagora</em></h3>
+            <p>AI-powered buy requests, AI onboarding, multi-country KYC/KYB, admin RBAC and the reports &amp; analytics module. Own releases and branches across all environments.</p>
+          </div>
+          <div class="job reveal">
+            <div class="when">Apr 2024 – Apr 2026</div>
+            <h3>Software Developer <em>@ Pepagora</em></h3>
+            <p>NestJS microservices, seller dashboard analytics, lead management, QR lead collection, product groups and the MySQL to MongoDB migration.</p>
+          </div>
+          <div class="job reveal">
+            <div class="when">Oct 2022 – Mar 2024</div>
+            <h3>PHP Web Developer <em>@ Ivagam Infotech</em></h3>
+            <p>Business web applications with PHP (CodeIgniter 3), MySQL and JavaScript for multiple clients.</p>
+          </div>
+          <div class="job reveal">
+            <div class="when">2018 – 2022</div>
+            <h3>B.E. Electronics &amp; Telecommunication</h3>
+            <p>Paavai Engineering College, Namakkal</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="contact">
+      <div class="wrap reveal">
+        <span class="num">05. What's next?</span>
+        <h2>Let's build something<br><span class="grad-text">together.</span></h2>
+        <p>I'm open to conversations about backend, platform and AI engineering. The fastest way to reach me is LinkedIn.</p>
+        <div class="buttons">
+          <a class="btn primary" href="https://www.linkedin.com/in/nareshtamilmani/" rel="me">Say hello on LinkedIn</a>
+          <!-- Add when ready:
+          <a class="btn ghost" href="https://github.com/YOUR-USERNAME" rel="me">GitHub</a>
+          <a class="btn ghost" href="mailto:YOUR-EMAIL">Email</a>
+          -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap"><span>© 2026 Tamil Mani E · Coimbatore, India</span><span>Built with HTML, CSS &amp; Three.js</span></div>
+  </footer>
+
+  <!-- Nav background, card spotlight, scroll reveal -->
+  <script>
+    const nav = document.getElementById('nav');
+    const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 20);
+    onScroll(); window.addEventListener('scroll', onScroll, { passive: true });
+
+    document.querySelectorAll('.card').forEach(c => c.addEventListener('pointermove', e => {
+      const r = c.getBoundingClientRect();
+      c.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+      c.style.setProperty('--my', (e.clientY - r.top) + 'px');
+    }));
+
+    const io = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    }), { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    document.querySelectorAll('.reveal').forEach((el, i) => {
+      el.style.transitionDelay = (i % 3) * 70 + 'ms';
+      io.observe(el);
+    });
+  </script>
+
+  <!-- Three.js: interactive particle wave + wireframe shape behind the hero -->
+  <script type="importmap">
+    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js" } }
+  </script>
+  <script type="module">
+    import * as THREE from 'three';
+
+    const canvas = document.getElementById('scene');
+    const hero = canvas.parentElement;
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const isMobile = window.innerWidth < 720;
+
+    let renderer;
+    try {
+      renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
+    } catch (e) { canvas.remove(); throw e; }
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+
+    const scene = new THREE.Scene();
+    scene.fog = new THREE.Fog(0x0A0B0F, 8, 34);
+    const camera = new THREE.PerspectiveCamera(55, 1, 0.1, 100);
+    camera.position.set(0, 4.2, 12);
+    camera.lookAt(0, 0, -4);
+
+    // ---- particle wave field ----
+    const COLS = isMobile ? 90 : 150, ROWS = 70, GAP = 0.34;
+    const count = COLS * ROWS;
+    const pos = new Float32Array(count * 3);
+    const col = new Float32Array(count * 3);
+    const blue = new THREE.Color('#6EA8FE'), violet = new THREE.Color('#A78BFA'), tmp = new THREE.Color();
+    let i = 0;
+    for (let r = 0; r < ROWS; r++) for (let c = 0; c < COLS; c++, i++) {
+      pos[i*3]   = (c - COLS / 2) * GAP;
+      pos[i*3+1] = 0;
+      pos[i*3+2] = -r * GAP + 4;
+      tmp.copy(blue).lerp(violet, c / COLS);
+      col[i*3] = tmp.r; col[i*3+1] = tmp.g; col[i*3+2] = tmp.b;
+    }
+    const geo = new THREE.BufferGeometry();
+    geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+    geo.setAttribute('color', new THREE.BufferAttribute(col, 3));
+
+    const dot = document.createElement('canvas'); dot.width = dot.height = 64;
+    const g = dot.getContext('2d');
+    const rg = g.createRadialGradient(32, 32, 0, 32, 32, 32);
+    rg.addColorStop(0, 'rgba(255,255,255,1)'); rg.addColorStop(0.35, 'rgba(255,255,255,0.9)'); rg.addColorStop(1, 'rgba(255,255,255,0)');
+    g.fillStyle = rg; g.fillRect(0, 0, 64, 64);
+
+    const field = new THREE.Points(geo, new THREE.PointsMaterial({
+      size: 0.095, vertexColors: true, transparent: true, opacity: 1,
+      map: new THREE.CanvasTexture(dot), depthWrite: false, blending: THREE.AdditiveBlending
+    }));
+    scene.add(field);
+
+    // ---- floating wireframe shape ----
+    const baseY = isMobile ? 4.6 : 2.4;
+    const shape = new THREE.Mesh(
+      new THREE.IcosahedronGeometry(isMobile ? 1.3 : 2.1, 1),
+      new THREE.MeshBasicMaterial({ color: 0xA78BFA, wireframe: true, transparent: true, opacity: 0.22 })
+    );
+    shape.position.set(isMobile ? 2.2 : 9, baseY, -3);
+    shape.visible = window.innerWidth >= 1100;   // only where there's empty space beside the text
+    scene.add(shape);
+    const core = new THREE.Mesh(
+      new THREE.IcosahedronGeometry(isMobile ? 0.7 : 1.1, 0),
+      new THREE.MeshBasicMaterial({ color: 0x6EA8FE, wireframe: true, transparent: true, opacity: 0.35 })
+    );
+    shape.add(core);
+
+    // ---- mouse ----
+    const mouse = { x: 0, y: 0, tx: 0, ty: 0 };
+    window.addEventListener('pointermove', e => {
+      mouse.tx = (e.clientX / window.innerWidth) * 2 - 1;
+      mouse.ty = (e.clientY / window.innerHeight) * 2 - 1;
+    }, { passive: true });
+
+    function resize() {
+      const w = hero.clientWidth, h = hero.clientHeight;
+      renderer.setSize(w, h, false);
+      camera.aspect = w / h;
+      camera.updateProjectionMatrix();
+      shape.visible = window.innerWidth >= 1100;
+    }
+    resize();
+    window.addEventListener('resize', resize);
+
+    let visible = true;
+    new IntersectionObserver(([e]) => { visible = e.isIntersecting; }).observe(hero);
+
+    const clock = new THREE.Clock();
+    function frame() {
+      requestAnimationFrame(frame);
+      if (!visible) return;
+      const t = reduce ? 0 : clock.getElapsedTime();
+      mouse.x += (mouse.tx - mouse.x) * 0.04;
+      mouse.y += (mouse.ty - mouse.y) * 0.04;
+
+      const p = geo.attributes.position.array;
+      for (let k = 0; k < count; k++) {
+        const x = p[k*3], z = p[k*3+2];
+        p[k*3+1] = Math.sin(x * 0.45 + t * 0.9) * 0.45
+                 + Math.cos(z * 0.55 + t * 0.7) * 0.35
+                 + Math.sin((x + z) * 0.25 + t * 0.5) * 0.25 - 1.6;
+      }
+      geo.attributes.position.needsUpdate = true;
+
+      field.rotation.y = mouse.x * 0.12;
+      camera.position.x = mouse.x * 0.9;
+      camera.position.y = 4.2 - mouse.y * 0.5;
+      camera.lookAt(0, 0, -4);
+
+      shape.rotation.x = t * 0.15 + mouse.y * 0.3;
+      shape.rotation.y = t * 0.2 + mouse.x * 0.4;
+      core.rotation.y = -t * 0.4;
+      shape.position.y = baseY + Math.sin(t * 0.8) * 0.18;
+
+      renderer.render(scene, camera);
+    }
+    frame();
+  </script>
+</body>
+</html>
