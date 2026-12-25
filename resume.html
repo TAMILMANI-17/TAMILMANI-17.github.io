@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Résumé – Tamil Mani E, Senior Full-Stack Engineer</title>
+  <meta name="description" content="Résumé of Tamil Mani E, Senior Full-Stack Engineer in Coimbatore, India: Node.js, NestJS, React, Next.js, MongoDB, AWS and AI-powered products.">
+  <link rel="canonical" href="https://tamilmani-17.github.io/resume.html">
+  <meta name="theme-color" content="#07080D">
+  <script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #07080D; --text: #F2F3F8; --muted: #9A9FB5; --line: rgba(255,255,255,.12);
+      --acc: #6D6BFF; --ink: #0B0C14; --paper: #FAFAFC; --p-muted: #4B5068; --p-dim: #8A8EA3; --p-line: rgba(11,12,20,.12);
+      --olive: #4F46E5; --ember: #9333EA;
+      --sans: "Geist", system-ui, Arial, sans-serif;
+      --serif: "Geist", system-ui, sans-serif;
+      --mono: "Geist Mono", ui-monospace, Consolas, monospace;
+      --ease: cubic-bezier(.2,.7,.1,1);
+    }
+    [data-theme="light"] { --bg: #E8E8F1; --text: #0B0C14; --muted: #4B5068; --line: rgba(11,12,20,.14); }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; }
+    body { background: var(--bg); color: var(--text); font-family: var(--sans); -webkit-font-smoothing: antialiased; min-height: 100vh; }
+    a { color: inherit; text-decoration: none; }
+
+    /* ---------- screen chrome ---------- */
+    #scene { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; }
+    .bar { position: sticky; top: 0; z-index: 5; display: flex; justify-content: space-between; align-items: center; gap: 12px;
+      padding: 16px 28px; backdrop-filter: blur(14px); background: color-mix(in srgb, var(--bg) 60%, transparent); border-bottom: 1px solid var(--line); }
+    .bar .back { font-family: var(--mono); font-size: 13px; color: var(--muted); display: inline-flex; gap: 8px; align-items: center; }
+    .bar .back:hover { color: var(--text); }
+    .bar .r { display: flex; gap: 10px; }
+    .b { display: inline-flex; align-items: center; gap: 8px; padding: 11px 20px; border-radius: 99px; font-weight: 600; font-size: 14.5px; border: 1px solid var(--line);
+      transition: transform .5s var(--ease), background .3s, color .3s; }
+    .b:hover { transform: translateY(-2px); }
+    .b.fill { background: linear-gradient(100deg, #7AA2FF, #8B7CFF 45%, #C084FC); color: #fff; border-color: transparent; box-shadow: 0 10px 30px -10px rgba(109,107,255,.7); }
+    .b svg { width: 16px; height: 16px; }
+    .stage { position: relative; z-index: 1; padding: 56px 20px 90px; perspective: 1600px; display: flex; justify-content: center; }
+    .hint { position: relative; z-index: 1; text-align: center; font-family: var(--mono); font-size: 12.5px; color: var(--muted); margin: -50px 0 60px; }
+
+    /* ---------- the sheet (A4) ---------- */
+    .sheet {
+      width: 210mm; height: 297mm; background: var(--paper); color: var(--ink); position: relative; overflow: hidden;
+      padding: 13mm 13mm 11mm; font-size: 8.9pt; line-height: 1.45;
+      box-shadow: 0 40px 120px -20px rgba(0,0,0,.6), 0 0 0 1px rgba(0,0,0,.04);
+      transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); transform-style: preserve-3d; transition: transform .8s var(--ease);
+      -webkit-print-color-adjust: exact; print-color-adjust: exact;
+      animation: rise 1.2s var(--ease) both;
+    }
+    @keyframes rise { from { opacity: 0; transform: translateY(60px) rotateX(14deg); } }
+    .sheet::before { /* blueprint dot grid, top-right */
+      content: ""; position: absolute; width: 120mm; height: 80mm; right: 0; top: 0;
+      background-image: radial-gradient(rgba(11,12,20,.14) .3mm, transparent .35mm); background-size: 4mm 4mm;
+      -webkit-mask-image: radial-gradient(ellipse at 100% 0, #000 20%, transparent 70%); mask-image: radial-gradient(ellipse at 100% 0, #000 20%, transparent 70%);
+    }
+    .arch { position: absolute; right: 12mm; top: 11mm; width: 48mm; height: auto; z-index: 1; }
+
+    header.top { position: relative; z-index: 1; padding-right: 50mm; }
+    .role { font-family: var(--mono); font-size: 7.6pt; letter-spacing: .06em; text-transform: uppercase; color: var(--p-muted); display: flex; align-items: center; gap: 2mm; }
+    .role i { width: 2mm; height: 2mm; border-radius: 50%; background: var(--olive); display: inline-block; }
+    h1 { margin: 2.4mm 0 0; font-size: 40pt; line-height: .9; letter-spacing: -0.055em; font-weight: 760; }
+    h1 em { font-style: normal; color: var(--olive); }
+    .summary { margin: 4mm 0 0; font-size: 10.4pt; line-height: 1.42; letter-spacing: -0.012em; max-width: 128mm; }
+    .summary b { font-weight: 600; background: linear-gradient(rgba(109,107,255,.22), rgba(109,107,255,.22)) 0 90% / 100% 34% no-repeat; }
+    .contacts { position: relative; z-index: 1; display: flex; flex-wrap: wrap; gap: 1.2mm 5mm; margin: 4.5mm 0 0; padding: 2.6mm 0; border-block: 1px solid var(--p-line);
+      font-family: var(--mono); font-size: 7.5pt; color: var(--p-muted); }
+    .contacts span b { color: var(--ink); font-weight: 500; }
+
+    .cols { display: grid; grid-template-columns: 1fr 54mm; gap: 9mm; margin-top: 5.5mm; position: relative; z-index: 1; }
+    h2 { margin: 0 0 2.6mm; font-family: var(--mono); font-weight: 500; font-size: 7.4pt; letter-spacing: .08em; text-transform: uppercase; color: var(--olive);
+      display: flex; align-items: center; gap: 2.5mm; }
+    h2::after { content: ""; flex: 1; height: 1px; background: var(--p-line); }
+    .job { margin-bottom: 4.2mm; }
+    .job-h { display: flex; justify-content: space-between; align-items: baseline; gap: 4mm; }
+    .job h3 { margin: 0; font-size: 11.2pt; letter-spacing: -0.03em; font-weight: 650; line-height: 1.2; }
+    .job h3 em { font-style: normal; font-weight: 400; color: var(--p-muted); }
+    .when { font-family: var(--mono); font-size: 7.3pt; color: var(--p-dim); white-space: nowrap; }
+    .job ul { margin: 1.6mm 0 0; padding: 0; list-style: none; }
+    /* bullets drawn as backgrounds (not positioned elements) so the PDF text layer keeps reading order */
+    .job li { padding-left: 4mm; margin-bottom: 1.1mm;
+      background: radial-gradient(circle, #8B8CFF 0 48%, #4F46E5 52% 62%, transparent 66%) 0 1.45mm / 2.1mm 2.1mm no-repeat; }
+    h1, .job h3, .proj b, .edu b, .ship b { word-spacing: .14em; }
+    .job li b { font-weight: 600; }
+    .job p { margin: 1.4mm 0 0; }
+
+    aside section { margin-bottom: 4.4mm; }
+    .tags { display: flex; flex-wrap: wrap; gap: 1.1mm; }
+    .tags span { font-size: 7.5pt; padding: .45mm 2mm; border-radius: 99px; border: 1px solid var(--p-line); background: rgba(255,255,255,.55); }
+    .tags span.k { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+    .skill-g { margin-bottom: 2.8mm; }
+    .skill-g small { display: block; font-family: var(--mono); font-size: 6.9pt; color: var(--p-dim); margin-bottom: 1.2mm; }
+    .proj { margin-bottom: 2.6mm; }
+    .proj b { display: block; font-size: 9.3pt; letter-spacing: -0.02em; }
+    .proj span { color: var(--p-muted); font-size: 8pt; display: block; }
+    .proj a { font-family: var(--mono); font-size: 7pt; color: var(--olive); }
+    .how { margin: 0 0 1.6mm; font-size: 8pt; color: var(--p-muted); line-height: 1.4; }
+    .how b { color: var(--ink); font-weight: 600; }
+    .edu b { display: block; font-size: 9.3pt; letter-spacing: -0.02em; line-height: 1.3; }
+    .edu span { color: var(--p-muted); font-size: 8pt; }
+    .ship { margin-top: 1mm; border-radius: 3mm; padding: 3mm 3.4mm; background: var(--ink); color: var(--paper); }
+    .ship b { display: block; font-size: 9.2pt; letter-spacing: -0.02em; margin-bottom: 1.6mm; }
+    .ship .flow { display: flex; align-items: center; gap: 1.2mm; font-family: var(--mono); font-size: 6.9pt; }
+    .ship .flow i { width: 1.8mm; height: 1.8mm; border-radius: 50%; border: .35mm solid #8B8CFF; display: inline-block; }
+    .ship .flow i.on { background: #8B8CFF; }
+    .ship .flow s { flex: 1; height: .3mm; background: rgba(250,250,252,.3); text-decoration: none; }
+    .ship .lbl { display: flex; justify-content: space-between; font-family: var(--mono); font-size: 6.3pt; color: rgba(250,250,252,.6); margin-top: 1mm; }
+
+    footer.f { position: absolute; left: 13mm; right: 13mm; bottom: 8mm; display: flex; justify-content: space-between; font-family: var(--mono); font-size: 6.8pt; color: var(--p-dim);
+      border-top: 1px solid var(--p-line); padding-top: 2mm; }
+
+    /* small screens: scale the sheet to fit */
+    @media (max-width: 860px) {
+      .stage { display: block; padding: 24px 0 0; height: calc(297mm * var(--k) + 60px); overflow: hidden; }
+      .sheet { margin-left: calc(50% - 105mm); transform-origin: top center; transform: scale(var(--k)); }
+      .bar { padding: 12px 16px; }
+      .bar .back span { display: none; }
+      .hint { display: none; }
+    }
+
+    @media print {
+      @page { size: A4; margin: 0; }
+      html, body { background: #fff; }
+      #scene, .bar, .hint { display: none !important; }
+      .stage { padding: 0; display: block; perspective: none; height: auto; }
+      .sheet { box-shadow: none; transform: none !important; animation: none; margin: 0; }
+    }
+  </style>
+</head>
+<body>
+  <canvas id="scene" aria-hidden="true"></canvas>
+
+  <div class="bar">
+    <a class="back" href="./">← <span>Back to portfolio</span></a>
+    <div class="r">
+      <a class="b" href="#" onclick="print();return false;">Print</a>
+      <a class="b fill" href="resume.pdf" download="Tamil-Mani-E-Resume.pdf">Download PDF
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg></a>
+    </div>
+  </div>
+
+  <div class="stage" id="stage">
+    <article class="sheet" id="sheet">
+      <svg class="arch" viewBox="0 0 180 132" aria-hidden="true" fill="none" stroke-linecap="round">
+        <g stroke="#0B0C14" stroke-opacity=".38" stroke-width="1.1">
+          <path d="M47 22 C47 36 90 30 90 44"/><path d="M133 22 C133 36 90 30 90 44"/>
+          <path d="M90 60 C90 72 21 70 21 82"/><path d="M90 60 C90 72 67 70 67 82"/><path d="M90 60 C90 72 113 70 113 82"/><path d="M90 60 C90 72 159 70 159 82"/>
+          <path d="M21 94 C21 106 52 102 52 110"/><path d="M67 94 C67 104 52 102 52 110"/><path d="M113 94 C113 104 128 102 128 110"/><path d="M159 94 C159 106 128 102 128 110"/>
+        </g>
+        <g stroke="#0B0C14" stroke-width="1.2" fill="#FAFAFC">
+          <rect x="20" y="8" width="54" height="14" rx="3"/><rect x="106" y="8" width="54" height="14" rx="3"/>
+          <rect x="4" y="82" width="34" height="12" rx="2.5"/><rect x="50" y="82" width="34" height="12" rx="2.5"/>
+          <rect x="96" y="82" width="34" height="12" rx="2.5"/><rect x="142" y="82" width="34" height="12" rx="2.5"/>
+          <path d="M38 112 v12 a14 4 0 0 0 28 0 v-12"/><ellipse cx="52" cy="112" rx="14" ry="4"/>
+          <path d="M114 112 v12 a14 4 0 0 0 28 0 v-12"/><ellipse cx="128" cy="112" rx="14" ry="4"/>
+        </g>
+        <rect x="58" y="44" width="64" height="16" rx="3" fill="#0B0C14"/>
+        <g fill="#8B8CFF"><circle cx="114" cy="52" r="2.4"/>
+          <rect x="62" y="29.5" width="4.5" height="4.5" rx="1" stroke="#4F46E5" stroke-width=".6"/>
+          <rect x="85" y="68" width="4.5" height="4.5" rx="1" stroke="#4F46E5" stroke-width=".6"/>
+          <rect x="40" y="70" width="4.5" height="4.5" rx="1" stroke="#4F46E5" stroke-width=".6"/>
+          <rect x="139" y="99" width="4.5" height="4.5" rx="1" stroke="#4F46E5" stroke-width=".6"/></g>
+        <rect x="118" y="73" width="4.5" height="4.5" rx="1" fill="#C084FC"/>
+        <g fill="#0B0C14" fill-opacity=".55"><rect x="27" y="13.5" width="22" height="3" rx="1.5"/><rect x="113" y="13.5" width="18" height="3" rx="1.5"/>
+          <rect x="9" y="86.5" width="16" height="3" rx="1.5"/><rect x="55" y="86.5" width="19" height="3" rx="1.5"/><rect x="101" y="86.5" width="14" height="3" rx="1.5"/><rect x="147" y="86.5" width="20" height="3" rx="1.5"/></g>
+        <rect x="65" y="50.5" width="30" height="3" rx="1.5" fill="#FAFAFC" fill-opacity=".7"/>
+      </svg>
+      <header class="top">
+        <div class="role"><i></i>Senior Full-Stack Engineer · Coimbatore, India</div>
+        <h1>Tamil Mani <em>E.</em></h1>
+        <p class="summary">Full-stack engineer with <b>4+ years</b> of experience building secure, scalable B2B platforms and <b>AI-powered products</b> with Node.js, NestJS, React/Next.js, MongoDB and AWS. I work end to end: from data model and APIs to the UI and the production release.</p>
+      </header>
+
+      <div class="contacts">
+        <span><b>nareshtamilmani08@gmail.com</b></span>
+        <span>tamilmani-17.github.io</span>
+        <span>linkedin.com/in/nareshtamilmani</span>
+        <span>github.com/TAMILMANI-17</span>
+      </div>
+
+      <div class="cols">
+        <main>
+          <h2>Experience</h2>
+
+          <div class="job">
+            <div class="job-h"><h3>Senior Software Engineer <em>at Pepagora</em></h3><span class="when">May 2026 – Present</span></div>
+            <ul>
+              <li><b>AI-powered buy requests:</b> buyers describe needs in natural language and multimodal input; AI turns them into structured requests, with a review and approval workflow and supplier matching.</li>
+              <li><b>AI onboarding assistant:</b> separate selling and sourcing flows, AI pre-fill of business profiles and products, and a chat assistant that guides each step.</li>
+              <li><b>Multi-country KYC &amp; KYB:</b> automatic and manual verification paths, government ID, face and business registration checks, admin review with full audit trail and secure document storage.</li>
+              <li><b>RBAC for the admin panel:</b> access groups with per-module permissions, user and group management, and audit logs across every module.</li>
+              <li><b>Reports &amp; analytics:</b> daily KPIs, trends, lead funnel and conversion, member, supplier and search insights, with boards for different teams.</li>
+              <li>Own releases across Local, Dev, UAT and Production: review and merge every pull request, designed the branching model, and ship hotfixes.</li>
+            </ul>
+          </div>
+
+          <div class="job">
+            <div class="job-h"><h3>Software Developer <em>at Pepagora</em></h3><span class="when">Apr 2024 – Apr 2026</span></div>
+            <ul>
+              <li>Built NestJS microservices and migrated core marketplace data from MySQL to MongoDB.</li>
+              <li>Built seller dashboard analytics, lead capture, routing and tracking, and product groups with drag-and-drop ordering.</li>
+              <li>Built QR code lead collection for events: personal QR codes, a mobile buyer form, automatic lead assignment and scan tracking.</li>
+            </ul>
+          </div>
+
+          <div class="job">
+            <div class="job-h"><h3>PHP Web Developer <em>at Ivagam Infotech</em></h3><span class="when">Oct 2022 – Mar 2024</span></div>
+            <ul>
+              <li>Built business web applications for multiple clients with PHP (CodeIgniter 3), MySQL and JavaScript.</li>
+            </ul>
+          </div>
+
+          <h2 style="margin-top:5mm">Selected projects</h2>
+          <div class="proj"><b>Auth &amp; access control system <a href="https://github.com/TAMILMANI-17/CMS">· github.com/TAMILMANI-17/CMS</a></b>
+            <span>Open-source full-stack auth: JWT access and refresh tokens, role-based permissions. Next.js, NestJS, MongoDB, Redux Toolkit.</span></div>
+          <div class="proj"><b>Hosting &amp; SSL automation</b>
+            <span>Internal tool that hosts sites on remote servers, issues SSL certificates and migrates data automatically. Node.js, Ansible, Linux.</span></div>
+          <div class="proj"><b>This portfolio <a href="https://tamilmani-17.github.io">· tamilmani-17.github.io</a></b>
+            <span>Hand-built site with an interactive 3D system diagram in Three.js, light and dark themes, and no framework.</span></div>
+        </main>
+
+        <aside>
+          <section>
+            <h2>Skills</h2>
+            <div class="skill-g"><small>backend</small><div class="tags"><span class="k">Node.js</span><span class="k">NestJS</span><span>TypeScript</span><span>REST APIs</span><span>Microservices</span><span>JWT &amp; RBAC</span><span>PHP</span><span>Python</span></div></div>
+            <div class="skill-g"><small>data &amp; frontend</small><div class="tags"><span class="k">MongoDB</span><span>MySQL</span><span class="k">React</span><span>Next.js</span><span>JavaScript</span><span>Three.js</span></div></div>
+            <div class="skill-g"><small>cloud &amp; devops</small><div class="tags"><span class="k">AWS</span><span>S3 · EC2 · SQS</span><span>Docker</span><span>Ansible</span><span>Git</span></div></div>
+            <div class="skill-g"><small>ai &amp; integrations</small><div class="tags"><span class="k">LLM APIs</span><span>AI features</span><span>Identity verification</span><span>Face verification</span><span>Third-party APIs</span></div></div>
+          </section>
+
+          <section>
+            <h2>Releases</h2>
+            <div class="ship">
+              <b>1+ year owning deployments</b>
+              <div class="flow"><i class="on"></i><s></s><i class="on"></i><s></s><i class="on"></i><s></s><i class="on"></i></div>
+              <div class="lbl"><span>Local</span><span>Dev</span><span>UAT</span><span>Prod</span></div>
+            </div>
+          </section>
+
+          <section class="edu">
+            <h2>Education</h2>
+            <b>B.E. Electronics &amp; Telecommunication</b>
+            <span>Paavai Engineering College, Namakkal · 2018 – 2022</span>
+          </section>
+
+          <section>
+            <h2>How I work</h2>
+            <p class="how"><b>Think first.</b> Understand the business problem before writing code.</p>
+            <p class="how"><b>Own it end to end.</b> From database design to the production release.</p>
+            <p class="how"><b>Secure by default.</b> Access control and audit trails from day one.</p>
+          </section>
+        </aside>
+      </div>
+
+      <footer class="f"><span>Tamil Mani E · Résumé 2026</span><span>Interactive version: tamilmani-17.github.io/resume.html</span></footer>
+    </article>
+  </div>
+  <p class="hint">Move your mouse over the page ✦</p>
+
+  <script>
+    const sheet = document.getElementById('sheet'), stage = document.getElementById('stage');
+    const fit = () => {
+      const k = Math.min(1, (innerWidth - 24) / sheet.offsetWidth);
+      stage.style.setProperty('--k', k.toFixed(4));
+    };
+    fit(); addEventListener('resize', fit);
+    if (matchMedia('(hover: hover) and (pointer: fine)').matches && !matchMedia('(prefers-reduced-motion: reduce)').matches && innerWidth > 860) {
+      addEventListener('pointermove', e => {
+        const x = e.clientX / innerWidth - .5, y = e.clientY / innerHeight - .5;
+        sheet.style.setProperty('--ry', (x * 8).toFixed(2) + 'deg');
+        sheet.style.setProperty('--rx', (-y * 6).toFixed(2) + 'deg');
+      }, { passive: true });
+    }
+  </script>
+  <script type="importmap">
+    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js" } }
+  </script>
+  <script type="module">
+    import { mountScene } from './assets/system.js';
+    if (!matchMedia('print').matches) {
+      const c = document.getElementById('scene');
+      mountScene(c, { host: document.documentElement, layout: (w, h) => {
+        const free = (w - 794) / 2;   // space left of the A4 sheet
+        if (w > 1100) return { cx: free / 2, cy: h * 0.56, r: Math.min(free * 0.46, h * 0.32) };
+        return { cx: w / 2, cy: 190, r: Math.min(w * 0.46, 230) };
+      } });
+    }
+  </script>
+</body>
+</html>
